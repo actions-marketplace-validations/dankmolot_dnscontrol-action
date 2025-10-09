@@ -1,6 +1,6 @@
 ---
-name: DNSControl Action
-description: Deploy your DNS configuration to multiple providers
+name: DNSControl Action v4.25.0
+description: Deploy your DNS configuration to multiple providers (with updated version 4.25.0)
 author: Koen Rouwhorst <info@koenrouwhorst.nl>
 branding:
   icon: cloud
